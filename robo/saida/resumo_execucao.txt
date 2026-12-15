@@ -1,0 +1,11 @@
+ASSUNTO: [RPA ContaFacil] Resumo da execucao - RA 6326072 (14/12/2026 22:03)
+
+Resumo da execução - ContaFacil BPO (RA: 6326072)
+Data/Hora: 14/12/2026 22:03:31
+Modo produção: False
+--------------------------------------------------
+Pagamentos em lote: 19 (APROVADO=7, AUDITORIA=4, ERRO_CRITICO=2, NAO_PROCESSADO=4, REJEITADO_CADASTRO=2)
+Itens no catálogo raspado: 27
+Faturas PDF válidas: 12 (Total BRL: R$ 58849.24 | Pendências: 3 | Anomalias: 1)
+ERP (12 item(ns)): 0 LANCADO, 12 JA_LANCADO, 0 FALHA
+Portal (13 item(ns)): 10 APROVADA, 3 AGUARDANDO_HUMANO

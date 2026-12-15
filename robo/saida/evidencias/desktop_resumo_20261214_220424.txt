@@ -1,0 +1,3 @@
+Data/Hora: 2026-12-14T22:04:32
+Janela: ERP Legado - Contas a Pagar
+Registros lancados: 7

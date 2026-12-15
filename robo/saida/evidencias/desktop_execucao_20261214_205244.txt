@@ -1,0 +1,10 @@
+Data/Hora: 2026-12-14T20:52:45
+Resolucao tela: 1360x768
+Itens aprovados considerados: 7
+- lote=lote_01 | id=PG-0101 | cnpj=11.222.333/0001-81 | valor=1250.00 | vencimento=05/12/2026
+- lote=lote_01 | id=PG-0102 | cnpj=22.333.444/0001-81 | valor=830.40 | vencimento=06/12/2026
+- lote=lote_01 | id=PG-0104 | cnpj=44.555.666/0001-81 | valor=450.90 | vencimento=08/12/2026
+- lote=lote_01 | id=PG-0108 | cnpj=77.888.999/0001-81 | valor=2999.99 | vencimento=12/12/2026
+- lote=lote_02 | id=PG-0201 | cnpj=88.999.000/0001-98 | valor=640.00 | vencimento=14/12/2026
+- lote=lote_03 | id=PG-0301 | cnpj=66.777.888/0001-81 | valor=5432.10 | vencimento=21/12/2026
+- lote=lote_03 | id=PG-0302 | cnpj=77.888.999/0001-81 | valor=199.90 | vencimento=22/12/2026

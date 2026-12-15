@@ -1,0 +1,4 @@
+arquivo,motivo
+fatura_digitalizada_corrompida.pdf,ARQUIVO_ILEGIVEL
+nf-2026-0113.pdf,FORNECEDOR_NAO_CADASTRADO
+nf-2026-0114.pdf,CAMPO_AUSENTE:valor_original
